@@ -31,7 +31,6 @@ jobs:
         with:
           name: Mocha-Test-Result
           path: test-results.xml
-jobs:
   code-coverage:
     name: Code Coverage
     runs-on: ubuntu-latest

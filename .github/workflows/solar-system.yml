@@ -44,8 +44,8 @@ jobs:
       - name: Install Dependencies
         run: npm install
       - name: Code Coverage
-        run: npm run coverage
         continue-on-error: true
+        run: npm run coverage
       - name: Archive Test Result
         if: always()
         uses: actions/upload-artifact@v4

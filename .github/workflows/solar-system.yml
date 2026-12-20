@@ -23,6 +23,11 @@ jobs:
           node-version: 20
       - name: Install Dependencies
         run: npm install
+      - name: Cache Dependencies
+        uses: action/cache@latest
+        with:
+          path: ~/.npm
+          key: ${{ runner.os }}-node-${{ hashFiles('package-lock.json') }}
       - name: Unit Testing
         run: npm test
       - name: Archive Test Result
